@@ -46,7 +46,7 @@ conda config --add channels bioconda
 conda config --add channels conda-forge
 ```
 You now should be able to install all programs you will need for your metagenomic analysis.
-When working with anaconda you can create new environments. These environments can have different python versions. These different python versions are needed for different programs. Some use the latest versions, others need some previous versions to be run. You always should check in advance which Python version a prgram requires. You then might need to create different conda environments for those different programs.
+When working with anaconda you can create new environments. These environments can have different python versions. These different python versions are needed for different programs. Some use the latest versions, others need some previous versions to be run. You always should check in advance which Python version a program requires. You then might need to create different conda environments for those different programs.
 
 We will be working with one program of the Metawrap Pipeline. Many of the other programs you will be using are already included in that environment, so you might start with installing that environment. Further, you can then install all other programs you will need, some might need a new environment. You will find more in the installation instructions of the single programs.
 
