@@ -1,4 +1,3 @@
-# Installing programs
 You will be working with different programs to analyze your metagenome. Depending on which server you work, you might need to install some programs yourself.
 
 This is a list of all the programs we will be using:     
