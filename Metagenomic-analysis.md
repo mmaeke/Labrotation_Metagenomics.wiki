@@ -1,4 +1,5 @@
-## Metagenomic analysis
+A metagenomic analysis consists of various steps. Below you will find all of the steps you will need to do to get a MAG (Metagenome Assembled Genome) of good quality. You will be starting with the first analysis. Once you will get your bin, you will continue with the Bin targeted reassembly.     
+     
 1. Quality check using FastQC
 2. Quality trimming and adapter trimming using BBDuk
 3. Quality check using FastQC
