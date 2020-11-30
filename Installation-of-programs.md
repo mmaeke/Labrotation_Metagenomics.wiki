@@ -50,5 +50,4 @@ When working with anaconda you can create new environments. These environments c
 
 We will be working with one program of the Metawrap Pipeline. Many of the other programs you will be using are already included in that environment, so you might start with installing that environment. Further, you can then install all other programs you will need, some might need a new environment. You will find more in the installation instructions of the single programs.
 
-[Conda Cheatsheet](conda-cheatsheet.pdf "Conda Cheatsheet")
-
+On the [Conda Cheat Sheet](https://github.com/mmaeke/Labrotation_Metagenomics/blob/main/conda-cheatsheet.pdf) you can find some commands which will help you in your program installation.
