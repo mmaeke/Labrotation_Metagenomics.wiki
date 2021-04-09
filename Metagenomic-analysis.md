@@ -6,7 +6,7 @@ A metagenomic analysis consists of various steps. Below you will find all of the
 4. Optional: Deduplication using [Clumpify](https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/clumpify-guide/)
 5. Optional: Quality check using FastQC
 6. Assembly using [Megahit](https://github.com/voutcn/megahit)
-7. Readmapping using [BBMap](https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/bbmap-guide/)
+7. Readmapping using [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/manual.shtml#mapping-quality-higher-more-unique)
 8. Binning using [CONCOCT](https://github.com/BinPro/CONCOCT) and [Metabat2](https://bitbucket.org/berkeleylab/metabat/src/master/)
 9. Bin refinement using the Bin_refinement module of [Metawrap](https://github.com/bxlab/metaWRAP)
 10. Classification of your Bins by using [GTDB_tk](https://github.com/Ecogenomics/GTDBTk)
