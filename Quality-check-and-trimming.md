@@ -1,3 +1,4 @@
+#### Quality check
 Before starting the analysis a first quality check needs to be performed (FastQC).
 
 To figure out which commands you need to use you have two options:
@@ -6,7 +7,7 @@ To figure out which commands you need to use you have two options:
 
 To run a quality check you will need your input (Read 1 and Read 2), an output directory in which the program shall put the output, a paramter to specify your input file format (fastq) and an option to specify how much computing memory you want to use.
 
-
+#### Adapter trimming
 After the quality check you will have an insight into the quality of your reads. From these files you then decide how you want to trim your reads, so they will end up having better quality.
 
 Usually the first step is to trim the adapters off your reads. You will find a file of the most common adapters in: ```anaconda3/envs/metagenomics/opt/bbmap-38.86-0/resources/adapters.fa```  
@@ -16,7 +17,10 @@ After copying this file to your working directory you should now be able to perf
 
 After running this command all adapters should be trimmed. Now we need to do a quality trimming.
 
+#### Quality trimming
 The Quality trimming can be performed on both reads at the same time. First, you need commands to specify your two input files and your two output files. Then you need a parameter specifying that you want to trim on the left and the right side of the reads. We want to quality trim the reads with a quality of 20. All reads with an average quality of 10 or less should be discarded. The minimum length of the reads, which will be kept, should be 100. Also, you might have seen that the base sequence content was quite oscillating in the beginning of the read. Therefore you want to remove the first 5 bases. For the end of the read you do not need a trimming of bases. Last, you also need a parameter to specify the computing memory.
 
+
+#### Quality check
 After doing the quality trimming you need to repeat the quality check to make sure that you removed all bad sequences.
 
