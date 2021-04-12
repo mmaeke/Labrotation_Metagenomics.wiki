@@ -1,5 +1,5 @@
 # Metagenomic analysis
- [Introduction](https://github.com/mmaeke/Labrotation_Metagenomics/Introduction)	 
+ [Home](https://github.com/mmaeke/Labrotation_Metagenomics/Introduction)	 
 
  [Metagenomic workflow](Metagenomic-analysis)
 
