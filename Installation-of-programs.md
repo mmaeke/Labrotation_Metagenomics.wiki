@@ -7,7 +7,8 @@ This is a list of all the programs we will be using:
 **Kraken2/Bracken**   Optional: abundance estimation   
 **Megahit**   Assembly   
 **Bowtie, BBMap**   Readmapping   
-**Samtools**   Converting your files from .sam to .bam and .bam.bai   
+**Samtools**   Converting your files from .sam to .bam and .bam.bai  
+**Anvio**    Analysis and visualization platform for microbial 'omics
 **Metabat2, CONCOCT**   Binning   
 **Metawrap bin_refinement**   Bin_refinement   
 **GTDB_tk**   Bin classification    
