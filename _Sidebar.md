@@ -1,9 +1,9 @@
 # Metagenomic analysis
  [Introduction](https://github.com/mmaeke/Labrotation_Metagenomics/wiki)	 
 
- [Metagenomic workflow](https://github.com/mmaeke/Labrotation_Metagenomics/wiki/Metagenomic-analysis)
+ [Metagenomic workflow](Metagenomic-analysis)
 
- [Installation of Programs](https://github.com/mmaeke/Labrotation_Metagenomics/wiki/Installation-of-programs)	
+ [Installation of Programs](Installation-of-programs)	
 
  [Quality check and trimming](Quality-check-and-trimming)	
 
