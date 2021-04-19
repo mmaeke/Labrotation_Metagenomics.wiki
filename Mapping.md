@@ -1,5 +1,5 @@
 #### Simplify Contig names
-Before Readmapping the names of the contigs within the assembly need to be simplified. To do this you can use the `anvi-script-reformat-fasta` command of [anvio](https://merenlab.org/software/anvio/). To use it you need to install anvio on the server following their Installation Guide [here]( https://merenlab.org/2016/06/26/installation-v2/#3-install-anvio). You can follow the instructions given in “A shortcut worth trying”. Please read carefully. Do not mix this installation up with the "Slower but reliable option". 
+Before Readmapping the names of the contigs within the assembly need to be simplified. To do this you can use the `anvi-script-reformat-fasta` command of [anvio](https://merenlab.org/software/anvio/). To use it you need to install anvio on the server following their Installation Guide [here]( https://merenlab.org/2016/06/26/installation-v2/#3-install-anvio). 
 After installing anvio you can then run the anvi-script-reformat-fasta command. To simplify your contig names, you will need to add the according flag. The assembly (`final.contigs.fa`) will be your input. The output file will be your simplified assembly. Also, it is helpful to create a report file in which the contig names of before and after simplification will be stored. Don’t forget to give it a name.
 
 #### Readmapping
